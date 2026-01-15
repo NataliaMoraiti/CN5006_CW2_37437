@@ -1,0 +1,9 @@
+# runtime uploads (outside prototype)
+uploads/
+uploads/**
+
+# OS / temp / logs
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
